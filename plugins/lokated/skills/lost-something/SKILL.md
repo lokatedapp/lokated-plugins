@@ -5,7 +5,7 @@ description: Help a guest who left something behind at a hotel, venue or restaur
 
 # Find something you left behind, with Lokated
 
-This plugin adds Lokated's MCP server, `lokated`. Lokated runs lost and found for hotels, venues and restaurants. The guest tools work without signing in: `find_lost_and_found`, `report_lost_item`, `confirm_lost_report`, `get_lost_report_status`, `get_item_status` and `get_shipment_status`.
+This plugin adds Lokated's MCP server, `lokated`. Lokated runs lost and found for hotels, venues and restaurants. The guest tools work without signing in: `find_lost_and_found`, `report_lost_item`, `get_lost_report_status`, `get_item_status` and `get_shipment_status`.
 
 Lokated can't search for a lost phone by GPS, call a property or search places that don't use Lokated. When a property isn't on Lokated, say so and suggest the guest contact the property directly.
 
@@ -20,21 +20,17 @@ Ask the guest for:
 - What they lost: color, brand, size and anything that makes the item easy to recognize.
 - Where at the property, ideally one of the property's `where_options`, and a room, table or seat number if they know one.
 - The first and last day of the visit.
-- Their name and email. Lokated sends a code to this email, and the property replies there. A phone number is optional.
+- Their name and email. Lokated sends a code to this email when they send the report, and the property replies there. A phone number is optional.
 
 Never invent a detail the guest didn't give you.
 
-## 3. Confirm, then report
+## 3. Confirm, then give the guest the report link
 
-Show the guest the property and every detail, and wait for a clear yes. Then call `report_lost_item` once. Lokated emails the guest a 6 digit code. The report doesn't reach the property until the code is confirmed.
+Show the guest the property and every detail, and wait for a clear yes. Then call `report_lost_item` once. The tool sends nothing: the result is a `report_url`, the property's lost and found page with the form filled in. Give the guest that link. On the page they check the details, pass a quick human check and type the code Lokated emails them, which sends the report to the property's team. Never say the report was sent before the guest finishes there.
 
-## 4. Confirm the code
+## 4. Check on a report
 
-Ask the guest for the code from the email. Never guess a code. Call `confirm_lost_report` with the `report_id` and the code. This sends the report to the property's team. Keep the returned `status_token`: `get_lost_report_status` needs the token, which works for 90 days. Give the guest the report's `reference`.
-
-## 5. Check on a report
-
-When the guest asks whether the property found the item, call `get_lost_report_status` with the `status_token`. Say only what the status says. Never say the item was found until the status says so.
+When the guest asks whether the property found the item, ask for the LF- reference from their confirmation email and the email they reported with, then call `get_lost_report_status`. Say only what the status says. Never say the item was found until the status says so.
 
 ## An item found email
 

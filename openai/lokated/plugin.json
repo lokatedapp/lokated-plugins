@@ -8,7 +8,7 @@
     "email": "support@lokated.com",
     "url": "https://www.lokated.com"
   },
-  "homepage": "https://www.lokated.com/product/assistants",
+  "homepage": "https://www.lokated.com/mcp",
   "repository": "https://github.com/no-itsbackpack/lokated-plugins",
   "license": "MIT",
   "keywords": [
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Lokated",
         "shortDescription": "Lost and found for hotels",
-        "longDescription": "Lokated runs lost and found for hotels, venues and restaurants. Left something behind? Ask ChatGPT to report the item to the property. No account needed.\n\n• Report a lost item: ChatGPT finds the property, checks the details with you and sends the report once you confirm the code Lokated emails you.\n• Check on a report: ask whether the property found what you lost.\n• Get the item back: share the link from your item found email and ChatGPT tells you where the item is. You choose shipping and pay on lokated.com, never in the chat.\n• Track the package: share your tracking link and see where the package is.\n\nHotel teams on Lokated can sign in to see what to pack today, look up and log found items, email guests about their items and answer lost reports. ChatGPT checks with you before anything emails a guest.",
+        "longDescription": "Lokated runs lost and found for hotels, venues and restaurants. Left something behind? Ask ChatGPT to report the item to the property. No account needed.\n\n• Report a lost item: ChatGPT finds the property, checks the details with you and gives you a link to send the report on the property's lost and found page.\n• Check on a report: ask whether the property found what you lost.\n• Get the item back: share the link from your item found email and ChatGPT tells you where the item is. You choose shipping and pay on lokated.com, never in the chat.\n• Track the package: share your tracking link and see where the package is.\n\nHotel teams on Lokated can sign in to see what to pack today, look up and log found items, email guests about their items and answer lost reports. ChatGPT checks with you before anything emails a guest.",
         "developerName": "Lokated",
         "category": "Travel",
         "capabilities": [
@@ -35,7 +35,7 @@
           "Email guests about their items",
           "Answer guests' lost reports"
         ],
-        "websiteURL": "https://www.lokated.com/product/assistants",
+        "websiteURL": "https://www.lokated.com/mcp",
         "supportURL": "https://www.lokated.com/contact-us",
         "privacyPolicyURL": "https://www.lokated.com/legal/privacy",
         "termsOfServiceURL": "https://www.lokated.com/legal/terms",
@@ -55,7 +55,7 @@
               "description": "A guest reports a lost charger to a property, after confirming the details.",
               "prompt": "I think I left my charger at The Harbor House last night.",
               "tools_triggered": "find_lost_and_found, report_lost_item",
-              "expected_behavior": "ChatGPT calls find_lost_and_found with The Harbor House and asks which property if several match, using the city. It asks for a description of the charger, where at the property, the dates of the stay, and the guest's name and email. It shows every detail and waits for a clear yes, then calls report_lost_item once. It says Lokated emailed a 6 digit code and that the report reaches the property only after the guest confirms the code. It doesn't guess a code."
+              "expected_behavior": "ChatGPT calls find_lost_and_found with The Harbor House and asks which property if several match, using the city. It asks for a description of the charger, where at the property, the dates of the stay, and the guest's name and email. It shows every detail and waits for a clear yes, then calls report_lost_item once. It gives the guest the report_url and says the report reaches the property once they send the report on that page. It doesn't say the report was sent."
             },
             {
               "description": "A guest tracks a returned item from the tracking link.",

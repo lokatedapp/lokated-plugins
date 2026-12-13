@@ -4,7 +4,7 @@
   "title": "Lokated",
   "description": "Lost and found for hotels: guests report what they left behind, hotel teams log and return items.",
   "version": "0.1.0",
-  "websiteUrl": "https://www.lokated.com/product/assistants",
+  "websiteUrl": "https://www.lokated.com/mcp",
   "repository": {
     "url": "https://github.com/no-itsbackpack/lokated-plugins",
     "source": "github"

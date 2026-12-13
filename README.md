@@ -4,7 +4,7 @@
 
 Lost and found for hotels, venues and restaurants, from Claude Code, Codex, GitHub Copilot, Gemini CLI or ChatGPT. The plugin adds Lokated's MCP server and two skills:
 
-- `lost-something`, for guests: your agent finds the property, collects the details, checks them with you and reports the lost item. You confirm the report with the code Lokated emails you. You can check on the report, see where a found item is and track the package. Guests don't need an account, and shipping is always paid on lokated.com.
+- `lost-something`, for guests: your agent finds the property, collects the details, checks them with you and reports the lost item. You finish the report on the property's lost and found page, where Lokated emails you a code. You can check on the report, see where a found item is and track the package. Guests don't need an account, and shipping is always paid on lokated.com.
 - `run-lost-and-found`, for hotel teams: your agent sees what to pack today, looks up and logs found items, emails guests and answers lost reports. The agent checks with you before anything emails a guest.
 
 ## Install
@@ -45,7 +45,7 @@ Then ask, for example: "I think I left my charger at The Harbor House last night
 
 ## Only the connector
 
-Claude, ChatGPT and other MCP clients can connect directly, without the skills, at `https://mcp.lokated.com/mcp`. Setup steps for each app are on [lokated.com/product/assistants](https://www.lokated.com/product/assistants).
+Claude, ChatGPT and other MCP clients can connect directly, without the skills, at `https://mcp.lokated.com/mcp`. Setup steps for each app are on [lokated.com/mcp](https://www.lokated.com/mcp).
 
 ## What's inside
 
@@ -68,8 +68,7 @@ For guests, with no sign-in:
 | Tool | What the tool does |
 | --- | --- |
 | `find_lost_and_found` | Finds whether a hotel, venue or restaurant takes lost item reports through Lokated |
-| `report_lost_item` | Starts a lost item report and emails the guest a 6 digit code |
-| `confirm_lost_report` | Confirms the report with the code, which sends the report to the property |
+| `report_lost_item` | Checks the details and returns the property's lost and found page with the form filled in, where the guest sends the report |
 | `get_lost_report_status` | Whether the property found what the guest reported |
 | `get_item_status` | Where a found item is, from the link in the guest's item found email, with the link to choose shipping and pay on lokated.com |
 | `get_shipment_status` | Where a returned package is, from the guest's tracking link |

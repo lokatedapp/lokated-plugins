@@ -7,12 +7,12 @@
     "email": "support@lokated.com",
     "url": "https://www.lokated.com"
   },
-  "homepage": "https://www.lokated.com/product/assistants",
+  "homepage": "https://www.lokated.com/mcp",
   "icon": "./assets/icon.png",
   "privacyPolicyUrl": "https://www.lokated.com/legal/privacy",
   "termsOfServiceUrl": "https://www.lokated.com/legal/terms",
   "supportUrl": "https://www.lokated.com/contact-us",
-  "documentationUrl": "https://www.lokated.com/product/assistants",
+  "documentationUrl": "https://www.lokated.com/mcp",
   "repository": "https://github.com/no-itsbackpack/lokated-plugins",
   "license": "MIT",
   "keywords": [
