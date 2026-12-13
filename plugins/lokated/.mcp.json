@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lokated": {
+      "type": "http",
+      "url": "https://mcp.lokated.com/mcp"
+    }
+  }
+}

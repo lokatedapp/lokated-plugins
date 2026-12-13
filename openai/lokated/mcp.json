@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "lokated": {
+      "type": "streamable-http",
+      "url": "https://mcp.lokated.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "client": {
+              "mode": "provided",
+              "clientId": "https://chatgpt.com/oauth/client.json",
+              "tokenEndpointAuthMethod": "none"
+            },
+            "authorizationUrl": "https://www.lokated.com/oauth/authorize",
+            "tokenUrl": "https://www.lokated.com/oauth/token",
+            "authorizationServerBase": "https://www.lokated.com",
+            "resource": "https://mcp.lokated.com/mcp",
+            "baseScopes": [
+              "items:read",
+              "items:write",
+              "messages:send",
+              "reports:read",
+              "reports:write"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

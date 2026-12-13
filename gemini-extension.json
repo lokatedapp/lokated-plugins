@@ -1,0 +1,10 @@
+{
+  "name": "lokated",
+  "version": "0.1.0",
+  "description": "Lost and found for hotels: guests report what they left behind and track the return, and hotel teams log found items, answer lost reports and see what to pack today.",
+  "mcpServers": {
+    "lokated": {
+      "httpUrl": "https://mcp.lokated.com/mcp"
+    }
+  }
+}

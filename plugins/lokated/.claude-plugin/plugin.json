@@ -1,0 +1,24 @@
+{
+  "name": "lokated",
+  "version": "0.1.0",
+  "description": "Lost and found for hotels: guests report what they left behind and track the return, and hotel teams log found items, answer lost reports and see what to pack today.",
+  "author": {
+    "name": "Lokated",
+    "email": "support@lokated.com",
+    "url": "https://www.lokated.com"
+  },
+  "homepage": "https://www.lokated.com/product/assistants",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://www.lokated.com/legal/privacy",
+  "termsOfServiceUrl": "https://www.lokated.com/legal/terms",
+  "supportUrl": "https://www.lokated.com/contact-us",
+  "documentationUrl": "https://www.lokated.com/product/assistants",
+  "repository": "https://github.com/no-itsbackpack/lokated-plugins",
+  "license": "MIT",
+  "keywords": [
+    "lost and found",
+    "hotels",
+    "hospitality",
+    "mcp"
+  ]
+}

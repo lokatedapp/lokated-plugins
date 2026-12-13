@@ -1,0 +1,15 @@
+{
+  "name": "lokated",
+  "description": "Lost and found for hotels, from your agent: guests report what they left behind and track the return, and hotel teams log found items and answer lost reports.",
+  "owner": {
+    "name": "Lokated",
+    "email": "support@lokated.com"
+  },
+  "plugins": [
+    {
+      "name": "lokated",
+      "source": "./plugins/lokated",
+      "description": "Lost and found for hotels: guests report what they left behind and track the return, and hotel teams log found items, answer lost reports and see what to pack today."
+    }
+  ]
+}

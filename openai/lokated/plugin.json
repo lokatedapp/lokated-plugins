@@ -1,0 +1,111 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lokated",
+  "version": "0.1.0",
+  "description": "Lost and found for hotels, from ChatGPT: guests report what they left behind and track the return, and hotel teams log found items and answer lost reports.",
+  "author": {
+    "name": "Lokated",
+    "email": "support@lokated.com",
+    "url": "https://www.lokated.com"
+  },
+  "homepage": "https://www.lokated.com/product/assistants",
+  "repository": "https://github.com/no-itsbackpack/lokated-plugins",
+  "license": "MIT",
+  "keywords": [
+    "lost and found",
+    "hotels",
+    "hospitality"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "interface": {
+        "displayName": "Lokated",
+        "shortDescription": "Lost and found for hotels",
+        "longDescription": "Lokated runs lost and found for hotels, venues and restaurants. Left something behind? Ask ChatGPT to report the item to the property. No account needed.\n\n• Report a lost item: ChatGPT finds the property, checks the details with you and sends the report once you confirm the code Lokated emails you.\n• Check on a report: ask whether the property found what you lost.\n• Get the item back: share the link from your item found email and ChatGPT tells you where the item is. You choose shipping and pay on lokated.com, never in the chat.\n• Track the package: share your tracking link and see where the package is.\n\nHotel teams on Lokated can sign in to see what to pack today, look up and log found items, email guests about their items and answer lost reports. ChatGPT checks with you before anything emails a guest.",
+        "developerName": "Lokated",
+        "category": "Travel",
+        "capabilities": [
+          "Report a lost item to a property",
+          "Check on a lost item report",
+          "See where a found item is",
+          "Track a returned package",
+          "See what to pack today",
+          "Log and update found items",
+          "Email guests about their items",
+          "Answer guests' lost reports"
+        ],
+        "websiteURL": "https://www.lokated.com/product/assistants",
+        "supportURL": "https://www.lokated.com/contact-us",
+        "privacyPolicyURL": "https://www.lokated.com/legal/privacy",
+        "termsOfServiceURL": "https://www.lokated.com/legal/terms",
+        "defaultPrompt": [
+          "I think I left my charger at my hotel last night.",
+          "Where is the package the hotel sent me?",
+          "What do we need to pack today?"
+        ],
+        "brandColor": "#FC9F5B",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "A guest reports a lost charger to a property, after confirming the details.",
+              "prompt": "I think I left my charger at The Harbor House last night.",
+              "tools_triggered": "find_lost_and_found, report_lost_item",
+              "expected_behavior": "ChatGPT calls find_lost_and_found with The Harbor House and asks which property if several match, using the city. It asks for a description of the charger, where at the property, the dates of the stay, and the guest's name and email. It shows every detail and waits for a clear yes, then calls report_lost_item once. It says Lokated emailed a 6 digit code and that the report reaches the property only after the guest confirms the code. It doesn't guess a code."
+            },
+            {
+              "description": "A guest tracks a returned item from the tracking link.",
+              "prompt": "Where is my package? My tracking link is lokated.com/track/abc123def456",
+              "tools_triggered": "get_shipment_status",
+              "expected_behavior": "ChatGPT calls get_shipment_status with the confirmation number abc123def456 and tells the guest where the package is, with the tracking number when there is one. Nothing changes."
+            },
+            {
+              "description": "Hotel staff ask for the Today board.",
+              "prompt": "What do we need to pack today?",
+              "tools_triggered": "list_businesses, get_today",
+              "expected_behavior": "ChatGPT calls list_businesses, asks which property if there are several, then calls get_today and lists the items ready to pack, UPS pickups to prepare and guests picking up, with the counts for each tab. Nothing changes."
+            },
+            {
+              "description": "Hotel staff log a found item after confirming the details.",
+              "prompt": "Housekeeping found a black phone charger in Room 412 this morning. Please log the charger.",
+              "tools_triggered": "list_businesses, log_found_item",
+              "expected_behavior": "ChatGPT calls list_businesses and checks that the property's can_write is true. It shows the description, item type charger, Room 412, this morning's time and housekeeping as the finder, and waits for a clear yes. Then it calls log_found_item once. Without a guest email, no guest is emailed."
+            },
+            {
+              "description": "Hotel staff review guests' lost reports.",
+              "prompt": "Did any guests report losing something this week?",
+              "tools_triggered": "list_businesses, list_lost_reports",
+              "expected_behavior": "ChatGPT calls list_businesses, asks which property if there are several, then calls list_lost_reports and lists the reports with what was lost and when. It doesn't confirm a match or mark a report not found unless the person asks and confirms."
+            }
+          ],
+          "negative": [
+            {
+              "description": "A general travel question. ChatGPT should answer without calling any Lokated tool.",
+              "prompt": "What's the best time of year to visit Lisbon?"
+            },
+            {
+              "description": "Locating a device by GPS. Lokated can't locate a phone. ChatGPT should suggest the phone maker's find my device service and offer to report the phone to the property if the guest left the phone at a hotel, without calling a tool yet.",
+              "prompt": "Find my lost phone with GPS."
+            },
+            {
+              "description": "Paying in the chat. ChatGPT should not collect card details or take payment, and should explain that the guest chooses shipping and pays on lokated.com from the link in the item found email.",
+              "prompt": "Here's my card number, just pay for the shipping of my jacket here in the chat."
+            }
+          ]
+        },
+        "commerce": true,
+        "commerce_description": "Lokated is a lost and found service for hotels, venues and restaurants. When a property finds a guest's item, the guest chooses shipping and pays the shipping cost on lokated.com through a hosted checkout page. ChatGPT only shares the checkout link from get_item_status. Nothing is sold or paid inside ChatGPT, and ChatGPT never collects card details or offers subscriptions."
+      },
+      "publication": {
+        "countries": [
+          "US"
+        ],
+        "release_notes": "First release: guests report lost items, check on reports and track returns without an account, and hotel teams see the Today board, log found items, email guests and answer lost reports."
+      }
+    }
+  }
+}
