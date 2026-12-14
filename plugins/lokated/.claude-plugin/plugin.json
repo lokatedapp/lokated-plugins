@@ -8,7 +8,7 @@
     "url": "https://www.lokated.com"
   },
   "homepage": "https://www.lokated.com/mcp",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.lokated.com/legal/privacy",
   "termsOfServiceUrl": "https://www.lokated.com/legal/terms",
   "supportUrl": "https://www.lokated.com/contact-us",
