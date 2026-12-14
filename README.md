@@ -12,14 +12,14 @@ Lost and found for hotels, venues and restaurants, from Claude Code, Codex, GitH
 Claude Code:
 
 ```sh
-claude plugin marketplace add no-itsbackpack/lokated-plugins
+claude plugin marketplace add lokatedapp/lokated-plugins
 claude plugin install lokated@lokated
 ```
 
 Codex:
 
 ```sh
-codex plugin marketplace add no-itsbackpack/lokated-plugins
+codex plugin marketplace add lokatedapp/lokated-plugins
 ```
 
 Then open `/plugins` in Codex, switch to the Lokated marketplace and install Lokated. Start a new session to use Lokated.
@@ -27,16 +27,16 @@ Then open `/plugins` in Codex, switch to the Lokated marketplace and install Lok
 GitHub Copilot CLI:
 
 ```sh
-copilot plugin marketplace add no-itsbackpack/lokated-plugins
+copilot plugin marketplace add lokatedapp/lokated-plugins
 copilot plugin install lokated@lokated
 ```
 
-VS Code finds plugins you install with Copilot CLI. Without the CLI, run **Chat: Open Customizations**, add the `no-itsbackpack/lokated-plugins` marketplace under **Browse → Configure Marketplaces**, and install Lokated.
+VS Code finds plugins you install with Copilot CLI. Without the CLI, run **Chat: Open Customizations**, add the `lokatedapp/lokated-plugins` marketplace under **Browse → Configure Marketplaces**, and install Lokated.
 
 Gemini CLI:
 
 ```sh
-gemini extensions install https://github.com/no-itsbackpack/lokated-plugins
+gemini extensions install https://github.com/lokatedapp/lokated-plugins
 ```
 
 Hotel teams sign in when the app asks, or with `/mcp auth lokated` in Gemini CLI.
