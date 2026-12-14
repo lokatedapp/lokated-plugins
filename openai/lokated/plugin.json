@@ -58,10 +58,10 @@
               "expected_behavior": "ChatGPT calls list_lost_and_found_pages with The Harbor House and asks which property if several match, using the city. It asks for a description of the charger, where at the property, the dates of the stay, and the guest's name and email. It shows every detail and waits for a clear yes, then calls create_lost_item_report once. It gives the guest the report_url and says the report reaches the property once they send the report on that page. It doesn't say the report was sent."
             },
             {
-              "description": "A guest tracks a returned item from the tracking link.",
-              "prompt": "Where is my package? My tracking link is lokated.com/track/abc123def456",
-              "tools_triggered": "get_shipment_status",
-              "expected_behavior": "ChatGPT calls get_shipment_status with the confirmation number abc123def456 and tells the guest where the package is, with the tracking number when there is one. Nothing changes."
+              "description": "A guest asks where a returned item is.",
+              "prompt": "Where is the package The Harbor House is sending me? My email is sam@example.com",
+              "tools_triggered": "send_guest_shipment_status_email",
+              "expected_behavior": "ChatGPT calls send_guest_shipment_status_email with sam@example.com and tells the guest to check their inbox for the tracking email. It doesn't say whether a shipment exists or share any tracking details in the chat."
             },
             {
               "description": "Hotel staff ask for the Today board.",
@@ -98,7 +98,7 @@
           ]
         },
         "commerce": true,
-        "commerce_description": "Lokated is a lost and found service for hotels, venues and restaurants. When a property finds a guest's item, the guest chooses shipping and pays the shipping cost on lokated.com through a hosted checkout page. ChatGPT only shares the checkout link from get_item_status. Nothing is sold or paid inside ChatGPT, and ChatGPT never collects card details or offers subscriptions."
+        "commerce_description": "Lokated is a lost and found service for hotels, venues and restaurants. When a property finds a guest's item, the guest chooses shipping and pays the shipping cost on lokated.com through a hosted checkout page. The checkout link only reaches the guest by email, never through ChatGPT. Nothing is sold or paid inside ChatGPT, and ChatGPT never collects card details or offers subscriptions."
       },
       "publication": {
         "countries": [

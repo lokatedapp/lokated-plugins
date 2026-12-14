@@ -69,9 +69,9 @@ For guests, with no sign-in:
 | --- | --- |
 | `list_lost_and_found_pages` | Finds whether a hotel, venue or restaurant takes lost item reports through Lokated |
 | `create_lost_item_report` | Checks the details and returns the property's lost and found page with the form filled in, where the guest sends the report |
-| `get_lost_report_status` | Whether the property found what the guest reported |
-| `get_item_status` | Where a found item is, from the link in the guest's item found email, with the link to choose shipping and pay on lokated.com |
-| `get_shipment_status` | Where a returned package is, from the guest's tracking link |
+| `send_guest_lost_report_status_email` | Emails the guest the latest on their lost item reports, at the email they reported with |
+| `send_guest_item_status_email` | Sends the item found email again, where the guest chooses shipping and pays on lokated.com |
+| `send_guest_shipment_status_email` | Sends the shipping email again with the tracking link |
 
 For hotel teams, with sign-in:
 
