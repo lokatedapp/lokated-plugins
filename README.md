@@ -67,8 +67,8 @@ For guests, with no sign-in:
 
 | Tool | What the tool does |
 | --- | --- |
-| `find_lost_and_found` | Finds whether a hotel, venue or restaurant takes lost item reports through Lokated |
-| `report_lost_item` | Checks the details and returns the property's lost and found page with the form filled in, where the guest sends the report |
+| `list_lost_and_found_pages` | Finds whether a hotel, venue or restaurant takes lost item reports through Lokated |
+| `create_lost_item_report` | Checks the details and returns the property's lost and found page with the form filled in, where the guest sends the report |
 | `get_lost_report_status` | Whether the property found what the guest reported |
 | `get_item_status` | Where a found item is, from the link in the guest's item found email, with the link to choose shipping and pay on lokated.com |
 | `get_shipment_status` | Where a returned package is, from the guest's tracking link |
@@ -80,12 +80,12 @@ For hotel teams, with sign-in:
 | `list_businesses` | The properties the app can work in, with each one's plan |
 | `get_today` | The Today board: items to pack, waiting on guests, with UPS and returned this month |
 | `list_items`, `get_item` | Found items, and everything about one item: the guest, shipment, history and messages |
-| `log_found_item` | Logs a found item. With a guest email, Lokated emails the guest. Lokated+ |
+| `create_item` | Logs a found item. With a guest email, Lokated emails the guest. Lokated+ |
 | `update_item` | Fixes an item's details or adds the guest. A new guest email emails the guest. Lokated+ |
-| `message_guest` | Emails the guest about the item. Replies come back to the item. Lokated+ |
+| `create_item_message` | Emails the guest about the item. Replies come back to the item. Lokated+ |
 | `list_lost_reports`, `get_lost_report` | Guests' lost reports, and one report with the found items that might match. Lokated+ |
-| `confirm_match` | Confirms a found item is the guest's, which emails the guest. Lokated+ |
-| `mark_report_not_found` | Tells the guest the team looked and didn't find the item. Lokated+ |
+| `confirm_lost_report_match` | Confirms a found item is the guest's, which emails the guest. Lokated+ |
+| `dismiss_lost_report` | Tells the guest the team looked and didn't find the item. Lokated+ |
 | `get_account` | Who is signed in, and the permissions they gave the app |
 
 Permissions: `items:read` (found items, the Today board and your numbers), `items:write` (log and update found items), `messages:send` (email guests about their items), `reports:read` (see guests' lost reports) and `reports:write` (confirm matches and mark reports not found, which emails the guest). When you sign in, you choose which properties the app can use.

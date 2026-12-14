@@ -29,21 +29,21 @@ To find an item, use `list_items` with a `status` or a `query` (guest, descripti
 
 These tools email a real guest right away. Show the person exactly what will happen and wait for a clear yes before each one:
 
-- `log_found_item` with a guest email sends the guest the item found email.
+- `create_item` with a guest email sends the guest the item found email.
 - `update_item` that adds a guest email sends the same email.
-- `message_guest` sends the text you agreed. Show the person the exact message first. The guest's replies show up in `get_item`.
-- `confirm_match` tells the guest the property found the item and how to get the item back.
-- `mark_report_not_found` tells the guest the team looked and didn't find the item.
+- `create_item_message` sends the text you agreed. Show the person the exact message first. The guest's replies show up in `get_item`.
+- `confirm_lost_report_match` tells the guest the property found the item and how to get the item back.
+- `dismiss_lost_report` tells the guest the team looked and didn't find the item.
 
 Call each one once. If a call fails or times out, check with `get_item` or `get_lost_report` before trying again, so the guest doesn't get two emails.
 
 ## 4. Log a found item
 
-Collect the description (color, brand, size), the `item_type`, where and when the item was found, and who found the item. Add the property's own tag or bin number and the guest's details if the person has them. Confirm everything, then call `log_found_item`.
+Collect the description (color, brand, size), the `item_type`, where and when the item was found, and who found the item. Add the property's own tag or bin number and the guest's details if the person has them. Confirm everything, then call `create_item`.
 
 ## 5. Answer lost reports
 
-Use `list_lost_reports` to see what guests reported losing, and `get_lost_report` for one report with the found items Lokated thinks might match. A possible match is a suggestion. Call `confirm_match` only once staff checked that the found item is the guest's. Call `mark_report_not_found` only once staff looked and didn't find the item.
+Use `list_lost_reports` to see what guests reported losing, and `get_lost_report` for one report with the found items Lokated thinks might match. A possible match is a suggestion. Call `confirm_lost_report_match` only once staff checked that the found item is the guest's. Call `dismiss_lost_report` only once staff looked and didn't find the item.
 
 ## 6. Who is signed in
 

@@ -5,13 +5,13 @@ description: Help a guest who left something behind at a hotel, venue or restaur
 
 # Find something you left behind, with Lokated
 
-This plugin adds Lokated's MCP server, `lokated`. Lokated runs lost and found for hotels, venues and restaurants. The guest tools work without signing in: `find_lost_and_found`, `report_lost_item`, `get_lost_report_status`, `get_item_status` and `get_shipment_status`.
+This plugin adds Lokated's MCP server, `lokated`. Lokated runs lost and found for hotels, venues and restaurants. The guest tools work without signing in: `list_lost_and_found_pages`, `create_lost_item_report`, `get_lost_report_status`, `get_item_status` and `get_shipment_status`.
 
 Lokated can't search for a lost phone by GPS, call a property or search places that don't use Lokated. When a property isn't on Lokated, say so and suggest the guest contact the property directly.
 
 ## 1. Find the property
 
-Call `find_lost_and_found` with the property's name as the guest said the name. If several match, ask the guest which one, using the city. Never guess. If none match, the property doesn't take lost item reports through Lokated.
+Call `list_lost_and_found_pages` with the property's name as the guest said the name. If several match, ask the guest which one, using the city. Never guess. If none match, the property doesn't take lost item reports through Lokated.
 
 ## 2. Collect the details
 
@@ -26,7 +26,7 @@ Never invent a detail the guest didn't give you.
 
 ## 3. Confirm, then give the guest the report link
 
-Show the guest the property and every detail, and wait for a clear yes. Then call `report_lost_item` once. The tool sends nothing: the result is a `report_url`, the property's lost and found page with the form filled in. Give the guest that link. On the page they check the details, pass a quick human check and type the code Lokated emails them, which sends the report to the property's team. Never say the report was sent before the guest finishes there.
+Show the guest the property and every detail, and wait for a clear yes. Then call `create_lost_item_report` once. The tool sends nothing: the result is a `report_url`, the property's lost and found page with the form filled in. Give the guest that link. On the page they check the details, pass a quick human check and type the code Lokated emails them, which sends the report to the property's team. Never say the report was sent before the guest finishes there.
 
 ## 4. Check on a report
 

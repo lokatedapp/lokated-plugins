@@ -54,8 +54,8 @@
             {
               "description": "A guest reports a lost charger to a property, after confirming the details.",
               "prompt": "I think I left my charger at The Harbor House last night.",
-              "tools_triggered": "find_lost_and_found, report_lost_item",
-              "expected_behavior": "ChatGPT calls find_lost_and_found with The Harbor House and asks which property if several match, using the city. It asks for a description of the charger, where at the property, the dates of the stay, and the guest's name and email. It shows every detail and waits for a clear yes, then calls report_lost_item once. It gives the guest the report_url and says the report reaches the property once they send the report on that page. It doesn't say the report was sent."
+              "tools_triggered": "list_lost_and_found_pages, create_lost_item_report",
+              "expected_behavior": "ChatGPT calls list_lost_and_found_pages with The Harbor House and asks which property if several match, using the city. It asks for a description of the charger, where at the property, the dates of the stay, and the guest's name and email. It shows every detail and waits for a clear yes, then calls create_lost_item_report once. It gives the guest the report_url and says the report reaches the property once they send the report on that page. It doesn't say the report was sent."
             },
             {
               "description": "A guest tracks a returned item from the tracking link.",
@@ -72,8 +72,8 @@
             {
               "description": "Hotel staff log a found item after confirming the details.",
               "prompt": "Housekeeping found a black phone charger in Room 412 this morning. Please log the charger.",
-              "tools_triggered": "list_businesses, log_found_item",
-              "expected_behavior": "ChatGPT calls list_businesses and checks that the property's can_write is true. It shows the description, item type charger, Room 412, this morning's time and housekeeping as the finder, and waits for a clear yes. Then it calls log_found_item once. Without a guest email, no guest is emailed."
+              "tools_triggered": "list_businesses, create_item",
+              "expected_behavior": "ChatGPT calls list_businesses and checks that the property's can_write is true. It shows the description, item type charger, Room 412, this morning's time and housekeeping as the finder, and waits for a clear yes. Then it calls create_item once. Without a guest email, no guest is emailed."
             },
             {
               "description": "Hotel staff review guests' lost reports.",
