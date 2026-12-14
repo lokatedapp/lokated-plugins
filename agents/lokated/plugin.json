@@ -1,4 +1,5 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lokated",
   "version": "0.1.0",
   "description": "Lost and found, handled. Guests report what they left, and your team matches and ships every item home.",

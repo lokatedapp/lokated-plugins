@@ -1,6 +1,6 @@
 ---
 name: lost-something
-description: Help a guest who left something behind at a hotel, venue or restaurant that uses Lokated. Use when the person says they lost or forgot something at a hotel, venue or restaurant, asks whether a property found their item, shares a link from a Lokated item found email, or asks where their returned package is.
+description: Help a guest who left something behind at a hotel, venue or restaurant that uses Lokated. Use when the person says they lost or forgot something at a hotel, venue or restaurant, asks whether a property found their item, has an item found email from Lokated, or asks where their returned package is.
 ---
 
 # Find something you left behind, with Lokated
@@ -24,9 +24,9 @@ Ask the guest for:
 
 Never invent a detail the guest didn't give you.
 
-## 3. Confirm, then give the guest the report link
+## 3. Confirm, then give the guest the report page
 
-Show the guest the property and every detail, and wait for a clear yes. Then call `create_lost_item_report` once. The tool sends nothing: the result is a `report_url`, the property's lost and found page with the form filled in. Give the guest that link. On the page they check the details, pass a quick human check and type the code Lokated emails them, which sends the report to the property's team. Never say the report was sent before the guest finishes there.
+Show the guest the property and every detail, and wait for a clear yes. Then call `create_lost_item_report` once. The tool sends nothing: the result is a `report_url`, the property's lost and found page with the form filled in. Give the guest that page. There they check the details, pass a quick human check and type the code Lokated emails them, which sends the report to the property's team. Never say the report was sent before the guest finishes there.
 
 ## 4. Check on a report
 
@@ -38,9 +38,9 @@ When the guest asks about an item a property found for them, ask for their email
 
 ## A return on the way
 
-When the guest asks where a returned item is, ask for their email and call `send_guest_shipment_status_email`. Lokated sends the shipping email again with the tracking link.
+When the guest asks where a returned item is, ask for their email and call `send_guest_shipment_status_email`. Lokated sends the shipping email again, with tracking.
 
-Never ask a guest for a report reference, an item link or a tracking number.
+Never ask a guest for a report reference or a tracking number.
 
 ## Privacy
 

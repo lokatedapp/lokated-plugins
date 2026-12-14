@@ -54,7 +54,7 @@ Claude, ChatGPT and other MCP clients can connect directly, without the skills, 
 | `plugins/lokated/skills/lost-something/SKILL.md` | How the agent helps a guest report a lost item, check on the report and get the item back |
 | `plugins/lokated/skills/run-lost-and-found/SKILL.md` | How the agent helps hotel teams with the Today board, found items, guest emails and lost reports |
 | `plugins/lokated/.mcp.json` | The MCP server, for Claude Code |
-| `plugins/lokated/mcp.json`, `plugin.json` | The same plugin in the Agent Plugins format, for Codex and GitHub Copilot |
+| `agents/lokated/` | The same plugin in the Agent Plugins format, for Codex and GitHub Copilot, kept apart so the Claude folder holds only Claude's files |
 | `openai/lokated/` | The ChatGPT app: its listing, OAuth settings, review test cases and `get-started` skill |
 | `gemini-extension.json` | The Gemini CLI extension |
 | `.claude-plugin/marketplace.json` | The Claude Code and GitHub Copilot marketplace |
@@ -103,7 +103,7 @@ Nothing reaches a guest without your say-so: the agent confirms every email to a
 Every change is a release. In the same commit, bump `version` in all of these together:
 
 - `plugins/lokated/.claude-plugin/plugin.json`
-- `plugins/lokated/plugin.json`
+- `agents/lokated/plugin.json`
 - `openai/lokated/plugin.json`
 - `gemini-extension.json`
 - `registry/server.json`, with the server's version
