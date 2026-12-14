@@ -1,7 +1,7 @@
 {
   "name": "lokated",
-  "version": "0.1.0",
-  "description": "Lost and found for hotels: guests report what they left behind and track the return, and hotel teams log found items, answer lost reports and see what to pack today.",
+  "version": "0.1.1",
+  "description": "Lost and found, handled. Guests report what they left, and your team matches and ships every item home.",
   "author": {
     "name": "Lokated",
     "email": "support@lokated.com",

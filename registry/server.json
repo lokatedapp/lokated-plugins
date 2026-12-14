@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.lokated/lokated",
   "title": "Lokated",
-  "description": "Lost and found for hotels: guests report what they left behind, hotel teams log and return items.",
-  "version": "0.1.1",
+  "description": "Lost and found, handled. Guests report what they left. Your team matches and ships every item home.",
+  "version": "0.1.2",
   "websiteUrl": "https://www.lokated.com/mcp",
   "repository": {
     "url": "https://github.com/lokatedapp/lokated-plugins",
