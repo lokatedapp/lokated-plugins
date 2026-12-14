@@ -39,6 +39,12 @@ Gemini CLI:
 gemini extensions install https://github.com/lokatedapp/lokated-plugins
 ```
 
+Antigravity:
+
+```sh
+agy plugin install https://github.com/lokatedapp/lokated-plugins/tree/main/antigravity/lokated
+```
+
 Hotel teams sign in when the app asks, or with `/mcp auth lokated` in Gemini CLI.
 
 Then ask, for example: "I think I left my charger at The Harbor House last night." or "What do we need to pack today?"
@@ -55,6 +61,7 @@ Claude, ChatGPT and other MCP clients can connect directly, without the skills, 
 | `plugins/lokated/skills/run-lost-and-found/SKILL.md` | How the agent helps hotel teams with the Today board, found items, guest emails and lost reports |
 | `plugins/lokated/.mcp.json` | The MCP server, for Claude Code |
 | `agents/lokated/` | The same plugin in the Agent Plugins format, for Codex and GitHub Copilot, kept apart so the Claude folder holds only Claude's files |
+| `antigravity/lokated/` | The same plugin for Antigravity, with its Marketplace page |
 | `openai/lokated/` | The ChatGPT app: its listing, OAuth settings, review test cases and `get-started` skill |
 | `gemini-extension.json` | The Gemini CLI extension |
 | `.claude-plugin/marketplace.json` | The Claude Code and GitHub Copilot marketplace |

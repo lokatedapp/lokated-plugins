@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lokated",
+  "displayName": "Lokated",
+  "description": "Lost and found, handled. Guests report what they left, and your team matches and ships every item home.",
+  "version": "0.1.0",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "I left my phone charger at The Harbor House last weekend. Can you help me report the charger?",
+    "What does our lost and found need today?",
+    "Log a grey wool scarf found in room 412 this morning."
+  ],
+  "author": {
+    "name": "Lokated",
+    "url": "https://www.lokated.com"
+  },
+  "homepage": "https://www.lokated.com/mcp",
+  "repository": "https://github.com/lokatedapp/lokated-plugins",
+  "license": "MIT",
+  "keywords": [
+    "lost and found",
+    "hotels",
+    "hospitality",
+    "mcp"
+  ]
+}
