@@ -1,18 +1,14 @@
 {
   "name": "lokated",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Lost and found, handled. Guests report what they left, and your team matches and ships every item home.",
   "author": {
     "name": "Lokated",
-    "email": "support@lokated.com",
     "url": "https://www.lokated.com"
   },
   "homepage": "https://www.lokated.com/mcp",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.lokated.com/legal/privacy",
-  "termsOfServiceUrl": "https://www.lokated.com/legal/terms",
-  "supportUrl": "https://www.lokated.com/contact-us",
-  "documentationUrl": "https://www.lokated.com/mcp",
   "repository": "https://github.com/lokatedapp/lokated-plugins",
   "license": "MIT",
   "keywords": [

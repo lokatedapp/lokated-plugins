@@ -8,7 +8,7 @@ description: Run a hotel, venue or restaurant's lost and found with Lokated. Use
 This plugin adds Lokated's MCP server, `lokated`. Lokated runs lost and found for hotels, venues and restaurants:
 
 - A **property** is a hotel, venue or restaurant. The person picks which properties the app can use when they sign in.
-- An **item** is something staff found. Once the guest is known, Lokated emails the guest, and the guest chooses shipping and pays on lokated.com.
+- An **item** is something staff found. Once the guest is known, Lokated emails the guest, and the guest chooses shipping and pays on Lokated's website.
 - A **lost report** is a guest saying what they left behind. Staff confirm a found item as the match, or mark the report not found.
 
 The hotel tools need the person signed in. The first call asks your app to sign them in. The connector works with the person's own permissions.
